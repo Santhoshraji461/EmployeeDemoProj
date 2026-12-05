@@ -23,9 +23,12 @@ public class Employee {
     private String email;
 
     @NotBlank(message = "Phone number is required")
-    @Pattern(regexp = "^[0-9]{10}$")
+    @Pattern(
+        regexp = "^[0-9]{10}$",
+        message = "Phone number must contain exactly 10 digits"
+    )
     private String phoneNumber;
-
+    
     @NotBlank(message = "Department is required")
     private String department;
 

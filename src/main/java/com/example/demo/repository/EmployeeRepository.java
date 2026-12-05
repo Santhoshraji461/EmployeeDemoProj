@@ -6,4 +6,6 @@ import com.example.demo.entity.Employee;
 public interface EmployeeRepository
         extends JpaRepository<Employee, Long> {
 
+    boolean existsByEmailIgnoreCase(String email);
+
 }
